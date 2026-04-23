@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程特色 - 海荣信息辟谷</title>
+    <meta name="description" content="海荣信息辟谷课程特色：绝对安全、特别简单、全程陪伴、只教有用的。专为中老年人设计。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: 120px 0 60px;
+            text-align: center;
+            color: var(--white);
+        }
+        .page-hero h1 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .page-hero p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        
+        /* 课程特点 */
+        .features-section {
+            padding: 80px 0;
+            background: var(--off-white);
+        }
+        .features-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .features-header h2 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .features-header p {
+            font-size: 1.1rem;
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+        .feature-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-xl);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.5rem;
+        }
+        .feature-card h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+        }
+        .feature-card p {
+            font-size: 0.95rem;
+            color: var(--gray);
+            line-height: 1.7;
+        }
+        
+        /* 课程内容 */
+        .content-section {
+            padding: 80px 0;
+        }
+        .course-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .course-content h2 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--accent);
+            display: inline-block;
+        }
+        .course-modules {
+            display: grid;
+            gap: 1.5rem;
+        }
+        .course-module {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            gap: 1.5rem;
+            background: var(--cream);
+            padding: 1.5rem;
+            border-radius: var(--radius-lg);
+            align-items: center;
+        }
+        .module-number {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .module-content h3 {
+            font-size: 1.25rem;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+        .module-content p {
+            color: var(--gray);
+            margin: 0;
+            line-height: 1.7;
+        }
+        
+        /* 6大好处 */
+        .benefits-section {
+            background: var(--off-white);
+            padding: 80px 0;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+        .benefit-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--accent);
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .benefit-card h3 {
+            font-size: 1.15rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .benefit-card p {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        /* 适合人群 */
+        .suitable-section {
+            padding: 80px 0;
+        }
+        .suitable-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .suitable-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: var(--cream);
+            padding: 1.25rem;
+            border-radius: var(--radius-md);
+            transition: all 0.3s ease;
+        }
+        .suitable-item:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateX(10px);
+        }
+        .suitable-item:hover p {
+            color: var(--white);
+        }
+        .suitable-icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        .suitable-item p {
+            margin: 0;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        /* 适用人群说明 */
+        .audience-note {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: 60px 0;
+            color: var(--white);
+            text-align: center;
+        }
+        .audience-note h2 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .audience-note p {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        @media (max-width: 1024px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .features-grid,
+            .benefits-grid,
+            .suitable-grid {
+                grid-template-columns: 1fr;
+            }
+            .course-module {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .module-number {
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">☯</span>
+                <span class="logo-text">海荣信息辟谷</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于辟谷</a></li>
+                <li><a href="teacher.html">老师介绍</a></li>
+                <li><a href="courses.html" class="active">课程特色</a></li>
+                <li><a href="testimonials.html">学员见证</a></li>
+                <li><a href="pricing.html">价格回报</a></li>
+                <li><a href="contact.html" class="btn-nav">立即咨询</a></li>
+            </ul>
+            <button class="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>课程特色</h1>
+            <p>专为中老年人设计：温和、不饿、不勉强，人人能学会</p>
+        </div>
+    </section>
+
+    <!-- 4大课程特点 -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-header">
+                <h2>课程4大特点</h2>
+                <p>简单才好坚持，安全才是真养生</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>绝对安全</h3>
+                    <p>不饿肚子、不搞极端、不伤害身体。上海龙华医院四年实验验证。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>特别简单</h3>
+                    <p>呼吸+静心+轻养，三步就会，一学就懂，专为中老年人设计。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>全程陪伴</h3>
+                    <p>有人带、有人教、有人陪，不孤单、不盲目。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💪</div>
+                    <h3>只教有用的</h3>
+                    <p>不讲大道理、不绕弯子，只教你能做到、能受益的方法。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容 -->
+    <section class="content-section">
+        <div class="container">
+            <div class="course-content">
+                <h2>课程内容</h2>
+                <div class="course-modules">
+                    <div class="course-module">
+                        <div class="module-number">01</div>
+                        <div class="module-content">
+                            <h3>开启辟谷功能</h3>
+                            <p>海荣老师带功上课，开启学员辟谷功能，激发人体免疫力，使学员进入全身通畅、心神愉悦的辟谷状态。</p>
+                        </div>
+                    </div>
+                    <div class="course-module">
+                        <div class="module-number">02</div>
+                        <div class="module-content">
+                            <h3>辟谷冥想</h3>
+                            <p>辟谷冥想帮助舒缓心情，释放压力，缓解焦虑，调节情志。让内心平静，身体放松。</p>
+                        </div>
+                    </div>
+                    <div class="course-module">
+                        <div class="module-number">03</div>
+                        <div class="module-content">
+                            <h3>食灵法（辅助方法）</h3>
+                            <p>食灵法是辟谷时期的辅助方法，用于解除部分学员辟谷过程中出现的空腹等不适感觉。</p>
+                        </div>
+                    </div>
+                    <div class="course-module">
+                        <div class="module-number">04</div>
+                        <div class="module-content">
+                            <h3>开智健身操</h3>
+                            <p>开智健身操是辟谷养生时期的动功，以脊椎为重点带动全身调整。规律练习可伸筋拔骨、气血通达、头脑清醒、精力充沛。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6大好处 -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="features-header">
+                <h2>坚持信息辟谷，6大好处看得见、摸得着</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">😴</div>
+                    <h3>睡眠变好</h3>
+                    <p>入睡快、睡得沉，半夜不醒，早上醒来精神足。</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🧠</div>
+                    <h3>头脑清亮</h3>
+                    <p>记性变好，不迷糊、不健忘，说话做事反应快。</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🍃</div>
+                    <h3>肠胃轻松</h3>
+                    <p>不胀、不腻、不反酸，消化舒服，吃饭香。</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🦋</div>
+                    <h3>身体轻盈</h3>
+                    <p>减轻身体负担，消水肿，走路更有劲、更轻松。</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">😊</div>
+                    <h3>情绪平稳</h3>
+                    <p>少生气、不烦躁、不钻牛角尖，心态平和。</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌟</div>
+                    <h3>延缓衰老</h3>
+                    <p>大脑少磨损、少受伤，人越养越年轻。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 适用人群说明 -->
+    <section class="audience-note">
+        <div class="container">
+            <h2>适用人群说明</h2>
+            <p>不管你以前有没有练过，都能轻松跟上。专为中老年人设计：温和、不饿、不勉强，人人能学会。</p>
+        </div>
+    </section>
+
+    <!-- 适合人群 -->
+    <section class="suitable-section">
+        <div class="container">
+            <div class="features-header">
+                <h2>这几类朋友，最适合来上信息辟谷课</h2>
+            </div>
+            <div class="suitable-grid">
+                <div class="suitable-item">
+                    <span class="suitable-icon">😔</span>
+                    <p>经常头昏脑胀、脑袋发沉、不清亮的人</p>
+                </div>
+                <div class="suitable-item">
+                    <span class="suitable-icon">😴</span>
+                    <p>晚上睡不好、入睡难、半夜容易醒的人</p>
+                </div>
+                <div class="suitable-item">
+                    <span class="suitable-icon">📱</span>
+                    <p>爱刷手机，信息看多了，越看越心累的人</p>
+                </div>
+                <div class="suitable-item">
+                    <span class="suitable-icon">🍽️</span>
+                    <p>吃一点就胀、消化慢、肠胃负担重的人</p>
+                </div>
+                <div class="suitable-item">
+                    <span class="suitable-icon">❤️</span>
+                    <p>想养大脑、护血管、稳情绪、少生病的朋友</p>
+                </div>
+                <div class="suitable-item">
+                    <span class="suitable-icon">👴</span>
+                    <p>想简单养生、健康长寿、越活越轻松的长辈</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>适合自己的养生，才是最好的养生</h2>
+                <p>我们不追求多，只追求每个人都能听懂、学会、用得上</p>
+                <a href="contact.html" class="btn btn-white">立即咨询课程</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">☯</span>
+                        <span class="logo-text">海荣信息辟谷</span>
+                    </div>
+                    <p>科学辟谷，养生新选择<br>40年经验，50万学员验证</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="about.html">关于辟谷</a></li>
+                        <li><a href="teacher.html">老师介绍</a></li>
+                        <li><a href="courses.html">课程特色</a></li>
+                        <li><a href="testimonials.html">学员见证</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>了解更多</h4>
+                    <ul>
+                        <li><a href="pricing.html">价格与回报</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p>添加微信咨询课程</p>
+                    <p class="wechat-id">微信：海荣信息辟谷</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 海荣信息辟谷 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

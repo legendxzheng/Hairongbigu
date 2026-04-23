@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学员见证 - 海荣信息辟谷</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-hero { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); padding: 120px 0 60px; text-align: center; color: var(--white); }
+        .page-hero h1 { font-family: var(--font-display); font-size: 2.5rem; margin-bottom: 1rem; }
+        .page-hero p { opacity: 0.9; font-size: 1.1rem; }
+        
+        .testimonials-section { padding: 80px 0; }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+        .testimonial-card { background: var(--cream); padding: 2rem; border-radius: var(--radius-xl); position: relative; }
+        .testimonial-card::before { content: '"'; font-family: var(--font-display); font-size: 6rem; color: var(--primary); opacity: 0.1; position: absolute; top: -10px; left: 20px; }
+        .testimonial-category { display: inline-block; background: var(--accent); color: var(--white); padding: 0.3rem 0.8rem; border-radius: var(--radius-xl); font-size: 0.75rem; margin-bottom: 1rem; }
+        .testimonial-card h3 { font-size: 1.15rem; color: var(--primary); margin-bottom: 0.75rem; }
+        .testimonial-card p { color: var(--gray); line-height: 1.8; margin-bottom: 1rem; }
+        .testimonial-author { font-weight: 600; color: var(--primary-dark); display: flex; align-items: center; gap: 0.5rem; }
+        .testimonial-author::before { content: '—'; color: var(--accent); }
+        
+        .cases-section { background: var(--off-white); padding: 80px 0; }
+        .cases-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .case-card { background: var(--white); padding: 1.5rem; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm); }
+        .case-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .case-card h3 { font-size: 1.1rem; color: var(--primary); margin-bottom: 0.5rem; }
+        .case-card p { font-size: 0.9rem; color: var(--gray); margin: 0; }
+        
+        @media (max-width: 768px) {
+            .testimonial-grid, .cases-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">☯</span><span class="logo-text">海荣信息辟谷</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于辟谷</a></li>
+                <li><a href="teacher.html">老师介绍</a></li>
+                <li><a href="courses.html">课程特色</a></li>
+                <li><a href="testimonials.html" class="active">学员见证</a></li>
+                <li><a href="pricing.html">价格回报</a></li>
+                <li><a href="contact.html" class="btn-nav">立即咨询</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>学员见证</h1>
+            <p>真实反馈，效果看得见</p>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <span class="testimonial-category">身体调理</span>
+                    <h3>调理了慢病，改善了体质</h3>
+                    <p>心脑血管、三高改善，肿瘤等慢病有效果。身体"重启"恢复正常，功能连接先天之炁，改变命运，功效显著。</p>
+                    <span class="testimonial-author">学员反馈</span>
+                </div>
+                <div class="testimonial-card">
+                    <span class="testimonial-category">关系改善</span>
+                    <h3>夫妻、亲子、朋友关系变好</h3>
+                    <p>通过辟谷调理，心情变好，家庭关系更加和睦。</p>
+                    <span class="testimonial-author">学员反馈</span>
+                </div>
+                <div class="testimonial-card">
+                    <span class="testimonial-category">减重效果</span>
+                    <h3>肥胖学员减重20斤</h3>
+                    <p>坚持练习开智健身操，配合辟谷，效果显著。</p>
+                    <span class="testimonial-author">学员反馈</span>
+                </div>
+                <div class="testimonial-card">
+                    <span class="testimonial-category">经典案例</span>
+                    <h3>母女81天辟谷后，十几年没吃过一颗药</h3>
+                    <p>这是最经典的案例之一，母女俩通过81天辟谷，彻底改变了身体状况。</p>
+                    <span class="testimonial-author">学员反馈</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cases-section">
+        <div class="container">
+            <h2 style="font-family: var(--font-display); text-align: center; font-size: 1.75rem; color: var(--primary); margin-bottom: 2rem;">学员案例分享</h2>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-icon">💪</div>
+                    <h3>三高改善</h3>
+                    <p>血压、血糖、血脂恢复正常</p>
+                </div>
+                <div class="case-card">
+                    <div class="case-icon">🏃</div>
+                    <h3>体质增强</h3>
+                    <p>免疫力提升，不再容易生病</p>
+                </div>
+                <div class="case-card">
+                    <div class="case-icon">😄</div>
+                    <h3>心情愉悦</h3>
+                    <p>心态平和，家庭和睦</p>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem; color: var(--gray);">更多案例详见各学员分享视频</p>
+        </div>
+    </section>
+
+    <!-- 课程现场 -->
+    <section class="class-section" style="padding: 80px 0; background: var(--white);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <span style="display: inline-block; background: var(--primary); color: white; padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.875rem; margin-bottom: 1rem;">课程现场</span>
+                <h2 style="font-family: var(--font-display); font-size: 1.75rem; color: var(--primary); margin-bottom: 0.5rem;">海荣信息辟谷深圳班</h2>
+                <p style="color: var(--gray);">真实课堂 · 温馨氛围 · 专业指导</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 1000px; margin: 0 auto;">
+                <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+                    <img src="images/class-shenzhen.jpg" alt="海荣信息辟谷深圳班合影" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                </div>
+                <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+                    <img src="images/class-shenzhen-2.jpg" alt="海荣信息辟谷深圳班学员合影" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                </div>
+            </div>
+            
+            <div style="max-width: 800px; margin: 2rem auto 0; text-align: center;">
+                <p style="line-height: 1.8; color: var(--gray-dark);">
+                    深圳班学员来自各行各业，有企业高管、退休教师、全职妈妈......
+                    大家怀着对健康的渴望相聚于此，在刘海荣老师的指导下，共同学习信息辟谷的智慧。
+                    课堂上，学员们认真聆听、积极互动，课后互相交流心得，形成了一个温暖的学习大家庭。
+                </p>
+                <div style="display: flex; justify-content: center; gap: 2rem; margin-top: 1.5rem; flex-wrap: wrap;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 700; color: var(--primary);">深圳</div>
+                        <div style="color: var(--gray);">课程地点</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 700; color: var(--primary);">小班</div>
+                        <div style="color: var(--gray);">精品教学</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2rem; font-weight: 700; color: var(--primary);">温馨</div>
+                        <div style="color: var(--gray);">学习氛围</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>辟谷是调理体质的神器</h2>
+                <p>海荣信息辟谷的实践证明了其在调理体质方面的显著效果</p>
+                <a href="contact.html" class="btn btn-white">立即咨询课程</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo"><span class="logo-icon">☯</span><span class="logo-text">海荣信息辟谷</span></div>
+                    <p>科学辟谷，养生新选择<br>40年经验，50万学员验证</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="about.html">关于辟谷</a></li>
+                        <li><a href="teacher.html">老师介绍</a></li>
+                        <li><a href="courses.html">课程特色</a></li>
+                        <li><a href="testimonials.html">学员见证</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>了解更多</h4>
+                    <ul>
+                        <li><a href="pricing.html">价格与回报</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p>添加微信咨询课程</p>
+                    <p class="wechat-id">微信：海荣信息辟谷</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 海荣信息辟谷 版权所有</p></div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>老师介绍 - 海荣信息辟谷</title>
+    <meta name="description" content="刘海荣老师介绍 - 中国高级气功师、海荣信息辟谷创始人、40年以上经验、50万学员。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: 120px 0 60px;
+            text-align: center;
+            color: var(--white);
+        }
+        .page-hero h1 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .page-hero p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        
+        /* 老师头部 */
+        .teacher-header {
+            background: var(--off-white);
+            padding: 60px 0;
+        }
+        .teacher-header-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+        .teacher-photo {
+            width: 350px;
+            height: 420px;
+            min-width: 350px;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        .teacher-info h2 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .teacher-subtitle {
+            font-size: 1.25rem;
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+        }
+        .teacher-intro {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--gray-dark);
+            margin-bottom: 2rem;
+        }
+        .teacher-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .teacher-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--white);
+            padding: 0.75rem 1.25rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            font-weight: 500;
+        }
+        .teacher-badge span {
+            font-size: 1.25rem;
+        }
+        
+        /* 详细简介 */
+        .bio-section {
+            padding: 60px 0;
+        }
+        .bio-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .bio-content h2 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--accent);
+            display: inline-block;
+        }
+        .bio-content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+            font-size: 1.05rem;
+        }
+        
+        /* 成就数据 */
+        .achievements {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: 80px 0;
+            color: var(--white);
+        }
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+        }
+        .achievement-item {
+            padding: 2rem;
+        }
+        .achievement-number {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin-bottom: 0.5rem;
+        }
+        .achievement-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* 荣誉资质 */
+        .honors-section {
+            padding: 60px 0;
+            background: var(--off-white);
+        }
+        .honors-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .honor-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+        .honor-icon {
+            font-size: 2rem;
+            width: 60px;
+            height: 60px;
+            background: var(--cream);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .honor-text h4 {
+            color: var(--primary-dark);
+            margin-bottom: 0.25rem;
+        }
+        .honor-text p {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin: 0;
+        }
+        
+        /* 全球分布 */
+        .global-section {
+            padding: 60px 0;
+        }
+        .global-content {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .global-content h2 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+        .global-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        .global-map {
+            background: var(--cream);
+            border-radius: var(--radius-xl);
+            padding: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            color: var(--gray);
+        }
+        
+        @media (max-width: 768px) {
+            .teacher-header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .teacher-photo {
+                width: 280px;
+                height: 340px;
+                min-width: 280px;
+            }
+            }
+            .teacher-badges {
+                justify-content: center;
+            }
+            .achievements-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .honors-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">☯</span>
+                <span class="logo-text">海荣信息辟谷</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于辟谷</a></li>
+                <li><a href="teacher.html" class="active">老师介绍</a></li>
+                <li><a href="courses.html">课程特色</a></li>
+                <li><a href="testimonials.html">学员见证</a></li>
+                <li><a href="pricing.html">价格回报</a></li>
+                <li><a href="contact.html" class="btn-nav">立即咨询</a></li>
+            </ul>
+            <button class="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>授课老师</h1>
+            <p>40年经验，辟谷界资深鼻祖</p>
+        </div>
+    </section>
+
+    <!-- 老师头部 -->
+    <section class="teacher-header">
+        <div class="container">
+            <div class="teacher-header-content">
+                <div class="teacher-photo">
+                    <img src="images/teacher-liu.jpg" alt="刘海荣老师" style="width:100%;height:100%;object-fit:cover;object-position:70% center;border-radius:var(--radius-xl);">
+                </div>
+            <div class="teacher-info">
+                <h2>刘海荣老师</h2>
+                <p class="teacher-subtitle">中国高级气功师 · 海荣信息辟谷创始人</p>
+                <p class="teacher-intro">
+                    刘海荣老师，河南范县人，出生于武术世家，是中国高级气功师、海荣信息辟谷创始人，致力于将气功功法融入全民健身。
+                </p>
+                <div class="teacher-badges">
+                    <div class="teacher-badge"><span>🏛️</span> 前人大代表</div>
+                    <div class="teacher-badge"><span>🏅</span> 前政协委员</div>
+                    <div class="teacher-badge"><span>🎖️</span> 全国先进</div>
+                    <div class="teacher-badge"><span>🏆</span> 气功大师</div>
+                </div>
+                <a href="contact.html" class="btn btn-primary">立即咨询课程</a>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- 成就数据 -->
+    <section class="achievements">
+        <div class="container">
+            <div class="achievements-grid">
+                <div class="achievement-item">
+                    <div class="achievement-number">40+</div>
+                    <div class="achievement-label">年教学经验</div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-number">50万+</div>
+                    <div class="achievement-label">全球学员</div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-number">4年</div>
+                    <div class="achievement-label">医学实验验证</div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-number">3</div>
+                    <div class="achievement-label">国家认可</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 详细简介 -->
+    <section class="bio-section">
+        <div class="container">
+            <div class="bio-content">
+                <h2>老师简介</h2>
+                <p>
+                    刘海荣老师，河南范县人，出生于武术世家，是中国高级气功师、海荣信息辟谷创始人，致力于将气功功法融入全民健身。
+                </p>
+                <p>
+                    1988年创编了海荣信息辟谷，开设简单易学、内外兼修、动静相宜、身心并炼、融气功为一体的养生课程。经过三年大小型辟谷实践，效果显著。
+                </p>
+                <p>
+                    老师不仅在教学上成就卓越，在社会认可方面也获得广泛肯定：入选范县前人大代表、前政协委员、三八红旗手，1983年被评为全国群众体育先进工作者，受国家体委多次表彰。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 荣誉资质 -->
+    <section class="honors-section">
+        <div class="container">
+            <div class="bio-content">
+                <h2>荣誉资质</h2>
+            </div>
+            
+            <!-- 电视杂志证书 & 现场照片 -->
+            <div class="certificate-showcase" style="background: var(--white); border-radius: var(--radius-lg); padding: 2rem; margin-bottom: 3rem; box-shadow: var(--shadow-md);">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 1.5rem;">
+                    <div class="certificate-image" style="border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm);">
+                        <img src="images/tv-studio.jpg" alt="健康大讲堂录制现场" style="width: 100%; height: auto; display: block;">
+                        <p style="text-align: center; padding: 0.5rem; background: var(--off-white); font-size: 0.875rem; color: var(--gray);">《健康大讲堂》录制现场</p>
+                    </div>
+                    <div class="certificate-image" style="border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm);">
+                        <img src="images/certificate-tv.jpg" alt="健康大讲堂荣誉证书" style="width: 100%; height: auto; display: block;">
+                        <p style="text-align: center; padding: 0.5rem; background: var(--off-white); font-size: 0.875rem; color: var(--gray);">节目荣誉证书</p>
+                    </div>
+                </div>
+                <div class="certificate-info" style="text-align: center;">
+                    <span style="display: inline-block; background: var(--primary); color: var(--white); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-bottom: 1rem;">权威媒体认证</span>
+                    <h3 style="font-family: var(--font-display); font-size: 1.5rem; color: var(--primary-dark); margin-bottom: 0.75rem;">健康大讲堂 · 大型百集电视杂志</h3>
+                    <p style="color: var(--gray); margin-bottom: 1rem;">2025年11月25日 · 中国·北京</p>
+                    <p style="line-height: 1.8; color: var(--gray-dark); max-width: 800px; margin: 0 auto;">受邀参加《健康大讲堂》大型百集电视杂志录制，与众多健康领域专家共同探讨养生智慧。该节目由中国国际教育电视台文艺中心策划录制，将在央视及多家网络平台播出。</p>
+                </div>
+            </div>
+            
+            <div class="honors-grid">
+                <div class="honor-item">
+                    <div class="honor-icon">🏛️</div>
+                    <div class="honor-text">
+                        <h4>范县前人大代表</h4>
+                        <p>被选为当地人大代表，为民众服务</p>
+                    </div>
+                </div>
+                <div class="honor-item">
+                    <div class="honor-icon">🏅</div>
+                    <div class="honor-text">
+                        <h4>范县前政协委员</h4>
+                        <p>参政议政，为社会发展建言献策</p>
+                    </div>
+                </div>
+                <div class="honor-item">
+                    <div class="honor-icon">🎖️</div>
+                    <div class="honor-text">
+                        <h4>全国群众体育先进工作者</h4>
+                        <p>1983年荣获国家体委表彰</p>
+                    </div>
+                </div>
+                <div class="honor-item">
+                    <div class="honor-icon">🏆</div>
+                    <div class="honor-text">
+                        <h4>中国气功科学研究会会员</h4>
+                        <p>特邀研究员，科普委员会委员</p>
+                    </div>
+                </div>
+                <div class="honor-item">
+                    <div class="honor-icon">🎯</div>
+                    <div class="honor-text">
+                        <h4>自然医学杰出人才</h4>
+                        <p>被第二届中国自然健康医学大会组织委员会评为自然医学杰出人才</p>
+                    </div>
+                </div>
+                <div class="honor-item">
+                    <div class="honor-icon">📚</div>
+                    <div class="honor-text">
+                        <h4>河南省气功协会顾问</h4>
+                        <p>河南省气功协会和气功研究会顾问</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 全球分布 -->
+    <section class="global-section">
+        <div class="container">
+            <div class="global-content">
+                <h2>全球学员超过50万人</h2>
+                <p>
+                    除了国内受益学员众多，课程也会定期在美国、加拿大和马来西亚举办，学员来自不同国家。（详见油管视频）
+                </p>
+                <div class="global-map">
+                    🌍 中国 · 美国 · 加拿大 · 马来西亚 · ...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 权威验证 -->
+    <section class="honors-section" style="background: var(--white);">
+        <div class="container">
+            <div class="bio-content">
+                <h2>权威医学验证</h2>
+                <p style="font-size: 1.2rem; color: var(--primary); margin-bottom: 2rem;">
+                    📍 上海中医药大学附属龙华医院（三甲医院）<br>
+                    ⏰ 2018-2022年长达四年的科学实验<br>
+                    👥 41位志愿者参加本次实验<br>
+                    ✅ 数据真实且公开透明
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>40年经验，妥妥的辟谷界鼻祖</h2>
+                <p>资深且受学员爱戴，学员受益后纷纷感谢并送锦旗</p>
+                <a href="contact.html" class="btn btn-white">立即咨询课程</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">☯</span>
+                        <span class="logo-text">海荣信息辟谷</span>
+                    </div>
+                    <p>科学辟谷，养生新选择<br>40年经验，50万学员验证</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="about.html">关于辟谷</a></li>
+                        <li><a href="teacher.html">老师介绍</a></li>
+                        <li><a href="courses.html">课程特色</a></li>
+                        <li><a href="testimonials.html">学员见证</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>了解更多</h4>
+                    <ul>
+                        <li><a href="pricing.html">价格与回报</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p>添加微信咨询课程</p>
+                    <p class="wechat-id">微信：海荣信息辟谷</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 海荣信息辟谷 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
+

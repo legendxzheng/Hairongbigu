@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>价格与回报 - 海荣信息辟谷</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-hero { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); padding: 120px 0 60px; text-align: center; color: var(--white); }
+        .page-hero h1 { font-family: var(--font-display); font-size: 2.5rem; margin-bottom: 1rem; }
+        .page-hero p { opacity: 0.9; font-size: 1.1rem; }
+        
+        .pricing-section { padding: 80px 0; }
+        .pricing-card { max-width: 500px; margin: 0 auto; background: var(--white); border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); overflow: hidden; text-align: center; }
+        .pricing-header { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); padding: 2.5rem; color: var(--white); }
+        .pricing-header h2 { font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 0.5rem; }
+        .pricing-header p { opacity: 0.9; font-size: 0.95rem; }
+        .pricing-body { padding: 2.5rem; }
+        .price { font-family: var(--font-display); font-size: 3.5rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+        .price span { font-size: 1rem; color: var(--gray); font-weight: 400; }
+        .price-note { font-size: 0.9rem; color: var(--gray); margin-bottom: 2rem; }
+        .pricing-features { text-align: left; margin-bottom: 2rem; }
+        .pricing-features li { padding: 0.75rem 0; border-bottom: 1px solid var(--gray-light); list-style: none; display: flex; align-items: center; gap: 0.75rem; }
+        .pricing-features li::before { content: '✓'; color: var(--success); font-weight: bold; }
+        
+        .returns-section { background: var(--off-white); padding: 80px 0; }
+        .returns-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+        .return-card { background: var(--white); padding: 2rem; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm); }
+        .return-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .return-card h3 { font-size: 1.1rem; color: var(--primary); margin-bottom: 0.5rem; }
+        .return-card p { font-size: 0.9rem; color: var(--gray); margin: 0; }
+        
+        .comparison-section { padding: 80px 0; }
+        .comparison-table { max-width: 800px; margin: 0 auto; border-collapse: collapse; width: 100%; }
+        .comparison-table th, .comparison-table td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--gray-light); }
+        .comparison-table th { background: var(--primary); color: var(--white); font-weight: 600; }
+        .comparison-table th:first-child { border-radius: var(--radius-md) 0 0 0; }
+        .comparison-table th:last-child { border-radius: 0 var(--radius-md) 0 0; }
+        .comparison-table tr:hover { background: var(--off-white); }
+        .comparison-note { text-align: center; margin-top: 2rem; color: var(--gray); font-size: 0.9rem; }
+        
+        @media (max-width: 768px) {
+            .returns-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">☯</span><span class="logo-text">海荣信息辟谷</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于辟谷</a></li>
+                <li><a href="teacher.html">老师介绍</a></li>
+                <li><a href="courses.html">课程特色</a></li>
+                <li><a href="testimonials.html">学员见证</a></li>
+                <li><a href="pricing.html" class="active">价格回报</a></li>
+                <li><a href="contact.html" class="btn-nav">立即咨询</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>价格与回报</h1>
+            <p>最好的投资，是投资自己的健康</p>
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <div class="container">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h2>开启辟谷功能带功费用</h2>
+                    <p>对于身体健康一辈子的事！</p>
+                </div>
+                <div class="pricing-body">
+                    <div class="price">¥12,800 <span>/ 初训</span></div>
+                    <p class="price-note">你要选择最好的，但不是最贵的方法！</p>
+                    <ul class="pricing-features">
+                        <li>海荣老师带功上课</li>
+                        <li>开启辟谷功能</li>
+                        <li>辟谷冥想教学</li>
+                        <li>食灵法传授</li>
+                        <li>开智健身操教学</li>
+                        <li>全程陪伴指导</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%;">立即报名</a>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--gray);">复训仅需 ¥1,280/次</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="returns-section">
+        <div class="container">
+            <h2 style="font-family: var(--font-display); text-align: center; font-size: 1.75rem; color: var(--primary); margin-bottom: 2rem;">投资在身体的回报</h2>
+            <div class="returns-grid">
+                <div class="return-card">
+                    <div class="return-icon">⏰</div>
+                    <h3>时光</h3>
+                    <p>对于生命最后关头，多活一年值千金！何况数十年！</p>
+                </div>
+                <div class="return-card">
+                    <div class="return-icon">😊</div>
+                    <h3>状态</h3>
+                    <p>省去因为各种不舒服的糟心，不耐烦处理的关系！</p>
+                </div>
+                <div class="return-card">
+                    <div class="return-icon">👨‍👩‍👧</div>
+                    <h3>关系</h3>
+                    <p>家庭的和睦和幸福</p>
+                </div>
+                <div class="return-card">
+                    <div class="return-icon">🌟</div>
+                    <h3>后代</h3>
+                    <p>子女的高质量生活品质！一次投资，几代受益！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison-section">
+        <div class="container">
+            <h2 style="font-family: var(--font-display); text-align: center; font-size: 1.75rem; color: var(--primary); margin-bottom: 2rem;">花费对比（以有基础疾病为例估算）</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>项目</th>
+                        <th>传统方式</th>
+                        <th>信息辟谷</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>去医院检查（每年1次，五年）</td>
+                        <td>¥15,000+</td>
+                        <td rowspan="5" style="background: var(--cream); vertical-align: middle; text-align: center; color: var(--primary); font-weight: 600;">¥12,800<br>一次投资</td>
+                    </tr>
+                    <tr>
+                        <td>手术等支出</td>
+                        <td>¥30,000 - ¥100,000+</td>
+                    </tr>
+                    <tr>
+                        <td>小病小痛支出（每年）</td>
+                        <td>¥1,000+</td>
+                    </tr>
+                    <tr>
+                        <td>理疗按摩保养（每年）</td>
+                        <td>¥5,000+</td>
+                    </tr>
+                    <tr>
+                        <td>时间成本（无法估算）</td>
+                        <td>排队、误工...</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="comparison-note">* 理性计算后：参加课程 + 坚持练开智健身操 + 偶尔复训 = 最少30年健康身体<br>预估节省超过10万元！</p>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>早一天清净，早一天健康</h2>
+                <p>想成为那样的人，就去做</p>
+                <a href="contact.html" class="btn btn-white">立即咨询课程</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo"><span class="logo-icon">☯</span><span class="logo-text">海荣信息辟谷</span></div>
+                    <p>科学辟谷，养生新选择<br>40年经验，50万学员验证</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="about.html">关于辟谷</a></li>
+                        <li><a href="teacher.html">老师介绍</a></li>
+                        <li><a href="courses.html">课程特色</a></li>
+                        <li><a href="testimonials.html">学员见证</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>了解更多</h4>
+                    <ul>
+                        <li><a href="pricing.html">价格与回报</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p>添加微信咨询课程</p>
+                    <p class="wechat-id">微信：海荣信息辟谷广东班</p>
+                    <div class="qrcode-container">
+                        <img src="images/qrcode.jpg" alt="微信二维码" class="qrcode-img">
+                        <p class="qrcode-hint">扫码添加好友咨询</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 海荣信息辟谷 版权所有</p></div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
